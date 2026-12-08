@@ -18,8 +18,14 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # ubuntu-latest runners already ship with a full Android SDK at $ANDROID_HOME.
+      # We just accept the SDK licenses so the Android Gradle Plugin is allowed to
+      # auto-download whatever platform/build-tools version this project needs.
+      # (We deliberately don't use android-actions/setup-android here: it tries to
+      # install the long-removed legacy "tools" package and fails with "Failed to
+      # find package 'tools'" on current SDK repositories.)
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
 
       # Just upload the project as a .zip to the repo (no need to extract it
       # yourself). This step finds that .zip anywhere in the repo, unzips it
