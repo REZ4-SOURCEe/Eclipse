@@ -1,0 +1,71 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      # Just upload the project as a .zip to the repo (no need to extract it
+      # yourself). This step finds that .zip anywhere in the repo, unzips it
+      # into ./source, and then builds from wherever its gradlew actually
+      # ends up (handles the zip having one top-level folder inside it, which
+      # is what GitHub's own "Download ZIP" and most exports produce).
+      - name: Locate and extract project zip
+        run: |
+          ZIP_PATH=$(find . -maxdepth 3 -iname "*.zip" | head -n 1)
+          if [ -z "$ZIP_PATH" ]; then
+            echo "::error::No .zip file found in the repo."
+            exit 1
+          fi
+          echo "Found zip: $ZIP_PATH"
+          mkdir -p source
+          unzip -q "$ZIP_PATH" -d source
+
+          GRADLEW_PATH=$(find source -maxdepth 4 -name "gradlew" | head -n 1)
+          if [ -z "$GRADLEW_PATH" ]; then
+            echo "::error::No gradlew found inside the extracted zip."
+            exit 1
+          fi
+          PROJECT_DIR=$(dirname "$GRADLEW_PATH")
+          echo "Project root: $PROJECT_DIR"
+          echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x "$PROJECT_DIR/gradlew"
+
+      # app/build.gradle.kts expects a debug.keystore at the project root.
+      # It's gitignored, so CI needs to generate one with the default
+      # Android debug credentials before the build step runs.
+      - name: Generate debug keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore "$PROJECT_DIR/debug.keystore" \
+            -storepass android -alias androiddebugkey -keypass android \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Build debug APK
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: ${{ env.PROJECT_DIR }}/app/build/outputs/apk/debug/app-debug.apk
