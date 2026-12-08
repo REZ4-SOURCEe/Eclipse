@@ -73,7 +73,7 @@ Every region offers its own atmosphere, challenges, discoveries, and secrets.
 
 📥 DOWNLOAD
 
-ECLIPSE v1.0.0
+[ECLIPSE v1.0.0](https://github.com/REZ4-SOURCEe/Eclipse/releases)
 
 The game is available through the GitHub Releases section.
 
