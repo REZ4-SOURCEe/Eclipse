@@ -1,16 +1,9 @@
-<div align="center"><img src="assets/logo.jpg" width="180" alt="ECLIPSE Logo">E C L I P S E
-
-A DARK FANTASY METROIDVANIA
-
-Descend through forgotten realms. Master blade and shadow. Restore the blackened sun.
-
-<br><p align="center">
-  <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/GENRE-METROIDVANIA-36CFC9?style=for-the-badge" alt="Metroidvania">
-  <img src="https://img.shields.io/badge/VERSION-1.0.0-5271FF?style=for-the-badge" alt="Version 1.0.0">
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE-2EA44F?style=for-the-badge" alt="Available">
-</p></div>---
-
+<div align="center"><p>
+  <img src="assets/logo.jpg" width="260" alt="ECLIPSE Logo">
+</p><h1 align="center">E C L I P S E</h1><h3 align="center">A DARK FANTASY METROIDVANIA</h3><p align="center">
+  Descend through forgotten realms.<br>
+  Master blade and shadow. Restore the blackened sun.
+</p></div>
 🌑 ABOUT ECLIPSE
 
 ECLIPSE is a 2D dark fantasy action-adventure Metroidvania developed for Android.
@@ -20,8 +13,6 @@ Descend into a mysterious world filled with forgotten kingdoms, dangerous creatu
 Explore interconnected environments, master powerful abilities, discover mysterious places, and uncover the secrets behind the blackened sun.
 
 ECLIPSE combines atmospheric exploration, action-based combat, and a mysterious dark fantasy world to create an immersive adventure.
-
----
 
 🎮 GAMEPLAY
 
@@ -35,8 +26,6 @@ Experience a dark fantasy world featuring:
 - Challenging boss encounters.
 - Hidden areas and secrets.
 - Mobile-friendly touchscreen controls.
-
----
 
 📸 SCREENSHOTS
 
@@ -52,21 +41,16 @@ Main Menu
 
 <p align="center">
   <img src="assets/screenshots/save-slots.jpg" width="100%" alt="ECLIPSE Save Selection">
-</p>---
+</p>✨ FEATURES
 
-✨ FEATURES
-
-Feature| Description
-⚔️ Combat| Action-based sword combat
-🌑 Exploration| Dark fantasy environments
-👹 Enemies| Different creatures and encounters
-👑 Bosses| Challenging boss battles
-🗺️ World| Exploration and hidden areas
-🛡️ Abilities| Special character abilities
-💾 Save System| Multiple save slots
-📱 Mobile Controls| Touchscreen gameplay
-
----
+- ⚔️ Action-based sword combat.
+- 🌑 Atmospheric dark fantasy environments.
+- 👹 Mysterious creatures and enemies.
+- 👑 Challenging boss encounters.
+- 🗺️ Exploration and hidden locations.
+- 🛡️ Special abilities and character progression.
+- 💾 Multiple save slots.
+- 📱 Touchscreen controls designed for Android.
 
 🌍 THE WORLD
 
@@ -76,33 +60,24 @@ Explore ancient architecture, abandoned kingdoms, underground forests, and dange
 
 Every region offers its own atmosphere, challenges, discoveries, and secrets.
 
----
-
 📱 PLATFORM & TECHNICAL INFORMATION
 
-Information| Details
-Platform| Android
-Genre| 2D Action / Metroidvania
-Art Style| Dark Fantasy
-Perspective| Side-scrolling 2D
-Orientation| Landscape
-Input| Touchscreen Controls
-Version| 1.0.0
-Developer| REZ4-SOURCEe
-
----
+- Platform: Android
+- Genre: 2D Action / Metroidvania
+- Art Style: Dark Fantasy
+- Perspective: Side-scrolling 2D
+- Orientation: Landscape
+- Input: Touchscreen Controls
+- Version: 1.0.0
+- Developer: REZ4-SOURCEe
 
 📥 DOWNLOAD
 
-<div align="center">GET ECLIPSE v1.0.0
+ECLIPSE v1.0.0
 
-<a href="../../releases/latest">
-  <img src="https://img.shields.io/badge/DOWNLOAD-ECLIPSE_v1.0.0-36CFC9?style=for-the-badge&logo=android&logoColor=white" alt="Download ECLIPSE">
-</a><br><br>
+The game is available through the GitHub Releases section.
 
-Download the latest available build from GitHub Releases.
-
-</div>---
+Visit the repository's Releases page to find available builds.
 
 🚧 DEVELOPMENT
 
@@ -122,19 +97,14 @@ Future development may include:
 - Additional story content and NPCs.
 - Android performance optimization.
 
----
-
 🛠️ PROJECT INFORMATION
 
-Information| Details
-Project Name| ECLIPSE
-Developer| REZ4-SOURCEe
-Current Version| 1.0.0
-Platform| Android
-Genre| Dark Fantasy Metroidvania
-Release| v1.0.0
-
----
+- Project Name: ECLIPSE
+- Developer: REZ4-SOURCEe
+- Current Version: 1.0.0
+- Platform: Android
+- Genre: Dark Fantasy Metroidvania
+- Release: v1.0.0
 
 🖤 DEVELOPER
 
@@ -142,15 +112,9 @@ Created and developed by REZ4-SOURCEe.
 
 Thank you for supporting ECLIPSE and following its journey.
 
----
+<br><div align="center"><h2>E C L I P S E</h2><h3>THE WORLD HAS FALLEN.</h3><h3>THE JOURNEY HAS JUST BEGUN.</h3><br><strong>DEVELOPED BY REZ4-SOURCEe</strong>
 
-<div align="center">🌘 E C L I P S E
-
-THE WORLD HAS FALLEN.
-
-THE JOURNEY HAS JUST BEGUN.
-
-<br>DEVELOPED BY REZ4-SOURCEe
+<br><br>
 
 © 2026 REZ4-SOURCEe. All rights reserved.
 
