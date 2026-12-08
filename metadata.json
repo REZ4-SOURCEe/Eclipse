@@ -1,0 +1,6 @@
+{
+  "name": "Eclipse",
+  "description": "A hand-painted 2D dark fantasy Metroidvania action platformer across four interconnected realms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
